@@ -14,4 +14,6 @@ This is easy, just what would you say if someone asked what game you're making. 
 
 This is things like 2D/3D, art style, 
 
-> TO BE CONTINUED
+> TO BE CONTINUED  
+
+[Next Page.](Start)
