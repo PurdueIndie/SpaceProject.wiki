@@ -2,7 +2,7 @@ This project has been setup up to be like an open source software project and as
 
 # Getting Started
 
-If you want to start working on a project already created on GitHub you can just clone or fork the repository and start from there (skip 1 & 2)
+If you want to start working on a project already created on GitHub you can just clone or fork the repository and start from step 3.
 
 1. Create a git repository
 
@@ -28,6 +28,8 @@ resource (for font, sound, etc files imported into godot)
 Open Godot create a new project and select your `game` folder and name your project
 
 > As soon as you open your project is a good time to set-up project settings if you know what you need for your game (if not maybe you should read the [design](design) tutorial)  
+
+If you copied a existing project, you should select `Import` and select the folder that `engine.cfg` is in. (In our case that would be `SpaceProject/game`)  
 
 
 4. Start!
