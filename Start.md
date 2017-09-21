@@ -33,3 +33,5 @@ Open Godot create a new project and select your `game` folder and name your proj
 4. Start!
 
 You should already have your game desiged before you start developing. Just starting will end up in spaghetti code and loss of direction, also if you are working in a group, it will be very difficult to make a cohesive project and connect each other's pieces.  
+
+[Next Page.](Godot)
