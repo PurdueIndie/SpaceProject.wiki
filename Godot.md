@@ -17,5 +17,5 @@ The `game` scene will contain functions for global variables, etc. The `ui` scen
 
 This allows us to create an API documentation with every scene to see how they can interact.  
 
-[Next Page.](Code\ Style\ Guide)
+[Next Page.](Code-Style-Guide)
 
