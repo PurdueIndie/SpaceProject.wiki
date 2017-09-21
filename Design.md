@@ -14,4 +14,6 @@ This is easy, just write what you would say if someone asked what game you are m
 
 This is things like 2D/3D, art style, 
 
-> TO BE CONTINUED
+> TO BE CONTINUED  
+
+[Next Page.](Start)

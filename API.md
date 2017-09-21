@@ -1,5 +1,3 @@
-# API
-
 ### [game.gd](https://github.com/PurdueIndieGameDev/SpaceProject/blob/master/game/script/game.gd)
 - pause_game()
 
