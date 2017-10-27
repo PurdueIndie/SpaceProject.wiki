@@ -5,5 +5,4 @@ Any functions called by an external source should follow this style. Any interna
     func [func_name]( [args] ):
     	[function_body]
 
-
 [Next Page.](API)
