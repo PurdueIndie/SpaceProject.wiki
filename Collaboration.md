@@ -1,0 +1,1 @@
+This project has been setup up to be like an open source software project and as such certain tools and proccesses we use aren't necessary / might break down as we get further, on the other hand it will teach useful skills and could turn out very interesting!
