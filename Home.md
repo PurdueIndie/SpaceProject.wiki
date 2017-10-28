@@ -1,4 +1,4 @@
-![SpaceProject Logo](ship.png)
+![SpaceProject Logo](Mark1.png)
 
 Welcome to the SpaceProject wiki!  
 
