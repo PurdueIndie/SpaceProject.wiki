@@ -1,4 +1,4 @@
-![SpaceProject Logo](Mark1.png)
+![SpaceProject Logo](/game/game_icon.png)
 
 Welcome to the SpaceProject wiki!  
 
