@@ -1,4 +1,4 @@
-![SpaceProject Logo](SpaceProject/game/game_icon.png)
+![SpaceProject Logo](https://github.com/PurdueIndieGameDev/SpaceProject/blob/master/game/game_icon.png)
 
 Welcome to the SpaceProject wiki!  
 
