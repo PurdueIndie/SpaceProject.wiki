@@ -13,3 +13,12 @@ This is the simplest form of movement we can achieve, but also the least powerfu
 - To move the sprite we are going to select the sprite in the hierarchy and click the add script button.
 - in the process function add `set_pos(get_pos() + 1)`
 - click Play
+
+2. KinematicBody2D
+
+This method uses the physics engine of Godot, but only to detect collisions not for movement. This is usually the preferred method (at least for players) as it simplifies collisions in your game, but gives you precise control over the object still
+
+3. RigidBody2D
+
+This method uses full physics interactions, which means to move a RigidBody you have to use forces, which simulate physics, but are imprecise. Use this only as needed.  
+
