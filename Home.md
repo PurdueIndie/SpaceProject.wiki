@@ -1,3 +1,5 @@
+![SpaceProject Logo](ship.png)
+
 Welcome to the SpaceProject wiki!  
 
 SpaceProject is a Godot game that was made for IGDC as a tutorial / collaborative project
@@ -8,5 +10,5 @@ We will also cover how to contribute to this project to teach how to use collabo
 
 We have spent a lot of time learning and still still a lot left to do! Help us get started by participating and giving feedback, we appreciate it!  
 
-[Tutorial Start.](Tutorial)
-[Collaboration.](Collaboration)
+[Tutorial Start.](Tutorial)  
+[Collaboration.](Collaboration)  

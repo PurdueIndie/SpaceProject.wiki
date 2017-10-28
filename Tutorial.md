@@ -1,6 +1,6 @@
 # Getting Started
 
-We are going to work on a 2d side-scrolling game (ala. Mario) to teach the basics of game development / the Godot engine, and hopefully it can teach you enough to get started on your own game.  
+We are going to work on a 2d top-down space game (ala. Asteriods) to teach the basics of game development / the Godot engine, and hopefully it can teach you enough to get started on your own game.  
 
 
 1. Clone the git repository OR download the ZIP files
